@@ -1,0 +1,17 @@
+19:14:11 **** Build of configuration Debug for project Pratica_02 ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -DSTM32F103xB=STM32F103xB -c -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02/Inc" -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02/F1_Header/Include" -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02/F1_Header/Device/ST/STM32F1xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Pratica_02.elf" @"objects.list"   -mcpu=cortex-m3 -T"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02/STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Pratica_02.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Pratica_02.elf
+ 
+arm-none-eabi-size  Pratica_02.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1296	      0	   1568	   2864	    b30	Pratica_02.elf
+arm-none-eabi-objdump -h -S Pratica_02.elf  > "Pratica_02.list"
+Finished building: default.size.stdout
+ 
+Finished building: Pratica_02.list
+ 
+
+19:14:12 Build Finished. 0 errors, 0 warnings. (took 174ms)
+

@@ -1,0 +1,7 @@
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02/F1_Header/Include/core_cm3.h:1511:22:__NVIC_EnableIRQ	2
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02/F1_Header/Include/core_cm3.h:1639:22:__NVIC_SetPriority	2
+../Src/main.c:22:6:EXTI0_IRQHandler	2
+../Src/main.c:35:6:EXTI9_5_IRQHandler	2
+../Src/main.c:46:6:EXTI15_10_IRQHandler	2
+../Src/main.c:56:6:setup	1
+../Src/main.c:85:5:main	1

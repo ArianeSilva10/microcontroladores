@@ -1,0 +1,18 @@
+19:14:10 **** Build of configuration Debug for project BM_EXTI ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -DSTM32F103xB=STM32F103xB -c -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/exemplos/BM_EXTI/Inc" -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/exemplos/BM_EXTI/F1_Header/Device/ST/STM32F1xx/Include" -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/exemplos/BM_EXTI/F1_Header/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "BM_EXTI.elf" @"objects.list"   -mcpu=cortex-m3 -T"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/exemplos/BM_EXTI/STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="BM_EXTI.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+/opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/bin/ld: warning: BM_EXTI.elf has a LOAD segment with RWX permissions
+Finished building target: BM_EXTI.elf
+ 
+arm-none-eabi-size  BM_EXTI.elf 
+arm-none-eabi-objdump -h -S BM_EXTI.elf  > "BM_EXTI.list"
+   text	   data	    bss	    dec	    hex	filename
+   1004	      8	   1568	   2580	    a14	BM_EXTI.elf
+Finished building: default.size.stdout
+ 
+Finished building: BM_EXTI.list
+ 
+
+19:14:10 Build Finished. 0 errors, 1 warnings. (took 296ms)
+

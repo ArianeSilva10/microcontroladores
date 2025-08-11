@@ -1,0 +1,69 @@
+#define USART2_BASE     0x40004400
+#define USART2_SR       (*(volatile uint32_t *)(USART2_BASE + 0x00))
+#define USART2_DR       (*(volatile uint32_t *)(USART2_BASE + 0x04))
+#define USART2_CR1      (*(volatile uint32_t *)(USART2_BASE + 0x0C))
+#define USART2_BRR      (*(volatile uint32_t *)(USART2_BASE + 0x08))
+
+#define TIM2_BASE       0x40000000
+#define TIM2_CCR1       (*(volatile uint32_t *)(TIM2_BASE + 0x34))
+#define TIM2_CCR2       (*(volatile uint32_t *)(TIM2_BASE + 0x38))
+#define TIM2_CCR3       (*(volatile uint32_t *)(TIM2_BASE + 0x3C))
+#define TIM2_ARR        (*(volatile uint32_t *)(TIM2_BASE + 0x2C))
+
+#define PWM_MAX         100
+#define CMD_BUF_SIZE    16
+
+volatile char cmd_buf[CMD_BUF_SIZE];
+volatile uint8_t cmd_index = 0;
+volatile uint8_t demo_mode = 0;
+
+void usart2_init(void) {
+    // Configura USART2 diretamente: habilitar clock, setar BRR, CR1, etc.
+    // Omitido aqui para foco na lógica principal.
+}
+
+char usart2_read(void) {
+    while (!(USART2_SR & (1 << 5))); // Espera RXNE
+    return (char)(USART2_DR & 0xFF);
+}
+
+void set_pwm(char channel, uint8_t value) {
+    uint32_t pulse = (TIM2_ARR * value) / PWM_MAX;
+    switch(channel) {
+        case 'r': TIM2_CCR1 = pulse; break;
+        case 'g': TIM2_CCR2 = pulse; break;
+        case 'b': TIM2_CCR3 = pulse; break;
+    }
+}
+
+void process_command(char *cmd) {
+    if (demo_mode && !(cmd[0] == 'd' || cmd[0] == 'D')) return;
+
+    if (cmd[0] == 'r' || cmd[0] == 'R' ||
+        cmd[0] == 'g' || cmd[0] == 'G' ||
+        cmd[0] == 'b' || cmd[0] == 'B') {
+        uint8_t value = (cmd[1] - '0') * 10 + (cmd[2] - '0');
+        if (value <= 99) set_pwm(cmd[0] | 0x20, value); // forçar lowercase
+    } else if (cmd[0] == 'd' || cmd[0] == 'D') {
+        demo_mode ^= 1; // TOGGLE modo demonstração
+    }
+}
+
+void main(void) {
+    usart2_init();
+    while (1) {
+        char c = usart2_read();
+        if (c == '\n' || c == '\r') {
+            cmd_buf[cmd_index] = '\0';
+            process_command((char *)cmd_buf);
+            cmd_index = 0;
+        } else {
+            if (cmd_index < CMD_BUF_SIZE - 1)
+                cmd_buf[cmd_index++] = c;
+            else
+                cmd_index = 0; // overflow
+        }
+
+        // Aqui você pode fazer a lógica do modo demonstração manualmente
+    }
+}

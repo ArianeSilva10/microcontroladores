@@ -1,0 +1,5 @@
+../Src/main.c:23:6:SysTick_Handler	1
+../Src/main.c:29:6:GpioSetup	1
+../Src/main.c:50:6:SysTickSetup	2
+../Src/main.c:72:6:SleepMode	1
+../Src/main.c:81:5:main	11

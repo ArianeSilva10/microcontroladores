@@ -1,0 +1,4 @@
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/modelo/F1_Header/Include/core_cm3.h:1639:22:__NVIC_SetPriority	2
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/modelo/F1_Header/Include/core_cm3.h:1834:26:SysTick_Config	2
+../Src/main.c:5:6:SysTick_Handler	1
+../Src/main.c:10:5:main	2

@@ -1,0 +1,15 @@
+#include <stdint.h>
+#include "stm32f1xx.h"
+
+void spiSetup(){
+	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;  // clk gpioA
+	RCC->APB2ENR |= RCC_APB2ENR_AFIOEN;   // enable alternate function
+	RCC->APB2ENR |= RCC_APB2ENR_SPI1EN;    // enable spi1
+
+	// SCK PA5
+}
+
+int main(void)
+{
+
+}

@@ -1,0 +1,10 @@
+19:14:13 **** Incremental Build of configuration Debug for project pratica_07 ****
+make -j8 all 
+arm-none-eabi-size  pratica_07.elf 
+   text	   data	    bss	    dec	    hex	filename
+   6556	     92	   1924	   8572	   217c	pratica_07.elf
+Finished building: default.size.stdout
+ 
+
+19:14:13 Build Finished. 0 errors, 0 warnings. (took 129ms)
+

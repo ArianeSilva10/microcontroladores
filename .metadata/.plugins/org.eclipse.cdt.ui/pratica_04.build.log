@@ -1,0 +1,10 @@
+19:14:13 **** Build of configuration Debug for project pratica_04 ****
+make -j8 all 
+arm-none-eabi-size  pratica_04.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1504	      4	   1580	   3088	    c10	pratica_04.elf
+Finished building: default.size.stdout
+ 
+
+19:14:13 Build Finished. 0 errors, 0 warnings. (took 140ms)
+

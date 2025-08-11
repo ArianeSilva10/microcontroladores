@@ -1,0 +1,89 @@
+#include <stdint.h>
+#include "stm32f1xx.h"
+
+#define CPU_CLK     8000000U
+#define BAUD_RATE   115200U
+#define MAX_PWM     99U
+
+char uart_buffer[5] = {0};
+uint8_t buf_index = 0;
+uint8_t demo_mode = 0;
+
+void UART1_Init(void) {
+    RCC->APB2ENR |= RCC_APB2ENR_IOPAEN | RCC_APB2ENR_USART1EN;
+    GPIOA->CRH &= ~(0xF << 4);  // PA9 TX
+    GPIOA->CRH |= (0xB << 4);
+    GPIOA->CRH &= ~(0xF << 8);  // PA10 RX
+    GPIOA->CRH |= (0x4 << 8);
+    USART1->BRR = (CPU_CLK + (BAUD_RATE / 2U)) / BAUD_RATE;
+    USART1->CR1 |= USART_CR1_RE | USART_CR1_TE | USART_CR1_UE;
+}
+
+void PWM_Init(void) {
+    RCC->APB2ENR |= RCC_APB2ENR_IOPBEN;
+    RCC->APB1ENR |= RCC_APB1ENR_TIM4EN;
+
+    GPIOB->CRL &= ~(0xFF << 24);
+    GPIOB->CRL |= (0xBB << 24); // PB6, PB7
+    GPIOB->CRH &= ~(0xF << 4);
+    GPIOB->CRH |= (0xB << 4);   // PB9
+
+    TIM4->PSC = 0;
+    TIM4->ARR = MAX_PWM;
+
+    TIM4->CCMR1 |= (6 << 4) | (1 << 3);   // CH1 - PB6
+    TIM4->CCMR1 |= (6 << 12) | (1 << 11); // CH2 - PB7
+    TIM4->CCMR2 |= (6 << 12) | (1 << 11); // CH4 - PB9
+
+    TIM4->CCER |= TIM_CCER_CC1E | TIM_CCER_CC2E | TIM_CCER_CC4E;
+    TIM4->CR1 |= TIM_CR1_ARPE | TIM_CR1_CEN;
+}
+
+void set_pwm(char ch, uint8_t val) {
+    switch(ch) {
+        case 'r': case 'R': TIM4->CCR1 = val; break;
+        case 'g': case 'G': TIM4->CCR2 = val; break;
+        case 'b': case 'B': TIM4->CCR4 = val; break;
+    }
+}
+
+void process_command(char *cmd) {
+    if ((cmd[0] == 'd' || cmd[0] == 'D') && cmd[1] == '\n') {
+        demo_mode ^= 1;  // TOGGLE demo mode
+        return;
+    }
+
+    if (demo_mode) return;  // Ignora comando se estiver em modo demonstração
+
+    if ((cmd[0] == 'r' || cmd[0] == 'g' || cmd[0] == 'b' ||
+         cmd[0] == 'R' || cmd[0] == 'G' || cmd[0] == 'B') &&
+        cmd[3] == '\n') {
+
+        uint8_t val = ((cmd[1] - '0') * 10 + (cmd[2] - '0'));
+        if (val <= MAX_PWM) {
+            set_pwm(cmd[0], val);
+        }
+    }
+}
+
+int main(void) {
+    UART1_Init();
+    PWM_Init();
+
+    while (1) {
+        if (USART1->SR & USART_SR_RXNE) {
+            char c = USART1->DR;
+
+            if (c == '\r') continue; // Ignora '\r' (Windows)
+            if (buf_index < 4) {
+                uart_buffer[buf_index++] = c;
+            }
+
+            if (c == '\n') {
+                uart_buffer[buf_index] = '\0';
+                process_command(uart_buffer);
+                buf_index = 0;
+            }
+        }
+    }
+}

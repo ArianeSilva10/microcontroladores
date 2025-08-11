@@ -1,0 +1,82 @@
+#include <stdint.h>
+#include "stm32f1xx.h"
+
+#define CPU_CLK     8000000U
+#define BAUD_RATE   115200U
+
+// LED Macros
+#define LED_R       (1U << 6)   // PB6
+#define LED_G       (1U << 7)   // PB7
+#define LED_B       (1U << 9)   // PB9
+
+char ch = '\0';
+
+void UART1_Init(void) {
+    // Habilita clock para GPIOA e USART1
+    RCC->APB2ENR |= RCC_APB2ENR_IOPAEN | RCC_APB2ENR_USART1EN;
+
+    // PA9 (TX) como Alternate function push-pull
+    GPIOA->CRH &= ~(0xF << 4);         // Limpa bits de configuração
+    GPIOA->CRH |= (0xB << 4);          // PA9 - AF output push-pull
+
+    // PA10 (RX) como input floating
+    GPIOA->CRH &= ~(0xF << 8);
+    GPIOA->CRH |= (0x4 << 8);          // PA10 - input floating
+
+    // Configura Baud Rate
+    USART1->BRR = (CPU_CLK + (BAUD_RATE / 2U)) / BAUD_RATE;
+
+    // Habilita receptor e transmissor
+    USART1->CR1 |= USART_CR1_RE | USART_CR1_TE;
+
+    // Habilita USART1
+    USART1->CR1 |= USART_CR1_UE;
+}
+
+void LED_Init(void) {
+    // Habilita clock para GPIOB
+    RCC->APB2ENR |= RCC_APB2ENR_IOPBEN;
+
+    // PB6, PB7, PB9 como output push-pull
+    GPIOB->CRL &= ~(0xFF << 24);       // Limpa bits PB6, PB7
+    GPIOB->CRL |= (0x22 << 24);        // Define como output 2MHz push-pull
+
+    GPIOB->CRH &= ~(0xFF << 4);        // Limpa bits PB9
+    GPIOB->CRH |= (0x22 << 4);         // Define como output 2MHz push-pull
+
+    // LEDs inicialmente desligados
+    GPIOB->ODR &= ~(LED_R | LED_G | LED_B);
+}
+
+void toggle_led(char c) {
+    switch(c) {
+        case 'R':
+        case 'r':
+            GPIOB->ODR ^= LED_R;
+            break;
+        case 'G':
+        case 'g':
+            GPIOB->ODR ^= LED_G;
+            break;
+        case 'B':
+        case 'b':
+            GPIOB->ODR ^= LED_B;
+            break;
+        default:
+            break;
+    }
+}
+
+int main(void) {
+    UART1_Init();
+    LED_Init();
+
+    while (1) {
+        // Aguarda chegada de dados via UART
+        while (!(USART1->SR & USART_SR_RXNE));
+
+        ch = USART1->DR;         // Lê caractere recebido
+
+        toggle_led(ch);          // Alterna LED com base no caractere
+    }
+}

@@ -1,0 +1,919 @@
+2025-07-01 19:07:01,022 [INFO] Activator:176 - 
+
+
+2025-07-01 19:07:01,025 [INFO] Activator:177 - !SESSION log4j initialized
+2025-07-01 19:07:04,080 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-07-01 19:07:04,730 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 19:07:04,745 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 19:07:04,745 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 19:07:04,746 [WARN] ApiDb:259 - Overriding images path with different value:  => /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 19:07:04,753 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 19:07:04,755 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 19:07:04,758 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 19:07:04,900 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 19:07:04,951 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 19:07:04,951 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 19:07:04,951 [INFO] ApiDb:261 - Set plugin images path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 19:07:04,951 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:04,951 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 19:07:04,951 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:04,951 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 19:07:04,951 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:04,951 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:04,951 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 19:07:05,007 [INFO] MainPanel:272 - HeapMemory: 268435456
+2025-07-01 19:07:05,119 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 19:07:05,120 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 19:07:05,120 [INFO] ApiDb:261 - Set plugin images path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 19:07:05,120 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:05,120 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 19:07:05,120 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:05,120 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 19:07:05,120 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:05,120 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 19:07:05,120 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 19:07:05,135 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 19:07:05,136 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2025-07-01 19:07:05,138 [INFO] PluginManage:310 - Check plugin analytics
+2025-07-01 19:07:05,282 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: 
+2025-07-01 19:07:05,282 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: 
+2025-07-01 19:07:05,282 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: 
+2025-07-01 19:07:05,284 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2025-07-01 19:07:05,284 [INFO] PluginManage:310 - Check plugin cadmodel
+2025-07-01 19:07:05,288 [INFO] CADModel:105 - Init CAD model plugin
+2025-07-01 19:07:05,288 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2025-07-01 19:07:05,288 [INFO] PluginManage:310 - Check plugin clock
+2025-07-01 19:07:05,295 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2025-07-01 19:07:05,295 [INFO] PluginManage:310 - Check plugin ddr
+2025-07-01 19:07:05,297 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2025-07-01 19:07:05,298 [INFO] PluginManage:310 - Check plugin filemanager
+2025-07-01 19:07:05,415 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2025-07-01 19:07:05,415 [INFO] PluginManage:310 - Check plugin ipmanager
+2025-07-01 19:07:05,430 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2025-07-01 19:07:05,430 [INFO] PluginManage:310 - Check plugin lpbam
+2025-07-01 19:07:05,446 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2025-07-01 19:07:05,447 [INFO] PluginManage:310 - Check plugin memorymap
+2025-07-01 19:07:05,463 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2025-07-01 19:07:05,463 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2025-07-01 19:07:05,484 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2025-07-01 19:07:05,484 [INFO] PluginManage:310 - Check plugin pinoutconfig
+2025-07-01 19:07:05,551 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2025-07-01 19:07:05,658 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2025-07-01 19:07:05,658 [INFO] PluginManage:310 - Check plugin power
+2025-07-01 19:07:05,666 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2025-07-01 19:07:05,667 [INFO] PluginManage:310 - Check plugin projectmanager
+2025-07-01 19:07:05,678 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2025-07-01 19:07:05,679 [INFO] PluginManage:310 - Check plugin rif
+2025-07-01 19:07:05,685 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2025-07-01 19:07:05,685 [INFO] PluginManage:310 - Check plugin thirdparty
+2025-07-01 19:07:05,786 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2025-07-01 19:07:05,786 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2025-07-01 19:07:05,786 [INFO] PluginManage:310 - Check plugin tools
+2025-07-01 19:07:05,786 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2025-07-01 19:07:05,787 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2025-07-01 19:07:05,788 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2025-07-01 19:07:05,788 [INFO] PluginManage:310 - Check plugin tutovideos
+2025-07-01 19:07:05,955 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2025-07-01 19:07:05,955 [INFO] PluginManage:310 - Check plugin updater
+2025-07-01 19:07:05,971 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2025-07-01 19:07:05,971 [INFO] PluginManage:310 - Check plugin userauth
+2025-07-01 19:07:05,974 [INFO] UserAuth:118 - Init User Auth plugin
+2025-07-01 19:07:05,974 [INFO] PluginManage:359 - Loaded plugin userauth (category:base,tabindex:14)
+2025-07-01 19:07:05,975 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+2025-07-01 19:07:06,111 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-07-01 19:07:06,156 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 19:07:06,157 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 19:07:06,164 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,164 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2025-07-01 19:07:06,167 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,168 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2025-07-01 19:07:06,175 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,175 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2025-07-01 19:07:06,181 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,181 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2025-07-01 19:07:06,182 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,182 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2025-07-01 19:07:06,183 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,183 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2025-07-01 19:07:06,185 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,185 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2025-07-01 19:07:06,187 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,187 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2025-07-01 19:07:06,192 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,194 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2025-07-01 19:07:06,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,198 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2025-07-01 19:07:06,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,200 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2025-07-01 19:07:06,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,201 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2025-07-01 19:07:06,203 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,203 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2025-07-01 19:07:06,205 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,205 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2025-07-01 19:07:06,207 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,207 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2025-07-01 19:07:06,210 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,210 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2025-07-01 19:07:06,211 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,211 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2025-07-01 19:07:06,213 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,213 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2025-07-01 19:07:06,214 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,215 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2025-07-01 19:07:06,216 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,216 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2025-07-01 19:07:06,222 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,222 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2025-07-01 19:07:06,223 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,223 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2025-07-01 19:07:06,225 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,226 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2025-07-01 19:07:06,227 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,227 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2025-07-01 19:07:06,232 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,232 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2025-07-01 19:07:06,234 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,234 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2025-07-01 19:07:06,236 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,236 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2025-07-01 19:07:06,238 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,238 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2025-07-01 19:07:06,239 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,239 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2025-07-01 19:07:06,242 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,242 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2025-07-01 19:07:06,243 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,244 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2025-07-01 19:07:06,246 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,246 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2025-07-01 19:07:06,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,247 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2025-07-01 19:07:06,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,250 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+2025-07-01 19:07:06,255 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,255 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2025-07-01 19:07:06,257 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,257 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2025-07-01 19:07:06,260 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,260 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2025-07-01 19:07:06,264 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,264 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2025-07-01 19:07:06,265 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,265 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2025-07-01 19:07:06,266 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,266 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2025-07-01 19:07:06,267 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,267 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2025-07-01 19:07:06,269 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,269 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2025-07-01 19:07:06,271 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,271 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2025-07-01 19:07:06,273 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,273 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2025-07-01 19:07:06,274 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,274 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2025-07-01 19:07:06,279 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 19:07:06,279 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2025-07-01 19:07:06,369 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,387 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 19:07:06,396 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 19:07:06,401 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 19:07:06,401 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 19:07:06,401 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,401 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2025-07-01 19:07:06,482 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,483 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 19:07:06,483 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 19:07:06,483 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,483 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2025-07-01 19:07:06,486 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,550 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,553 [INFO] DbMcusAds:53 - JSON generation date=Wed May 07 06:07:55 BRT 2025 (1746608875484)
+2025-07-01 19:07:06,553 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,580 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2025-07-01 19:07:06,754 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,756 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,756 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,756 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2025-07-01 19:07:06,757 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 19:07:06,779 [ERROR] Updater:1198 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2025-07-01 19:07:06,780 [INFO] Updater:1134 - Updater Version found : 6.14.1
+2025-07-01 19:07:06,795 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 19:07:07,106 [INFO] MainUpdater:2872 - connection check result : 10
+2025-07-01 19:07:07,107 [INFO] MainUpdater:3566 - Updater definition file requires update
+2025-07-01 19:07:07,107 [INFO] MainUpdater:289 - Updater Check For Update Now.
+2025-07-01 19:07:07,107 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.141
+2025-07-01 19:07:07,118 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2025-07-01 19:07:07,118 [INFO] UserAuth:171 - activating auth plugin
+2025-07-01 19:07:07,119 [INFO] UserAuth:484 - Internet connection configuration mode: 1
+2025-07-01 19:07:07,132 [INFO] JxBrowserEngine:152 - Initiate JxBrowser Engine with user profile folder
+2025-07-01 19:07:08,248 [INFO] WebApp:169 - Instantiating new browser for Auth
+2025-07-01 19:07:08,602 [INFO] ServerAccessManage:473 - Download File updaters.zip
+2025-07-01 19:07:08,685 [INFO] FileExtend:242 - Unzip File : updaters.zip
+2025-07-01 19:07:08,685 [INFO] FileExtend:257 - Standard Zip Deflate
+2025-07-01 19:07:08,788 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2025-07-01 19:07:08,788 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [1/15]
+2025-07-01 19:07:09,159 [INFO] WebApp:463 - Apply proxy settings
+2025-07-01 19:07:09,159 [INFO] WebApp:548 - Chromium requires no authentication
+2025-07-01 19:07:09,177 [INFO] WebApp:491 - Direct internet connection detected
+2025-07-01 19:07:09,194 [INFO] WebApp:894 - Register for checkConnection events
+2025-07-01 19:07:09,194 [INFO] WebApp:463 - Apply proxy settings
+2025-07-01 19:07:09,194 [INFO] WebApp:548 - Chromium requires no authentication
+2025-07-01 19:07:09,194 [INFO] WebApp:491 - Direct internet connection detected
+2025-07-01 19:07:09,352 [INFO] WebApp:225 - Starting web application
+2025-07-01 19:07:09,352 [INFO] WebApp:593 - Web application path used /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515/db/plugins/mcufinder/reactClient1/index.html
+2025-07-01 19:07:09,647 [INFO] ServerAccessManage:473 - Download File PacksControlFlags.xml
+2025-07-01 19:07:09,712 [INFO] WebApp:191 - Connection restablished
+2025-07-01 19:07:10,368 [INFO] ServerAccessManage:473 - Download File cubemx.pidx
+2025-07-01 19:07:10,482 [INFO] LoadServerUpdatesThread:375 - End of LoadServerUpdate Thread
+2025-07-01 19:07:10,636 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2025-07-01 19:07:11,868 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0
+2025-07-01 19:07:11,874 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2025-07-01 19:07:11,878 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST60.1.0.0
+2025-07-01 19:07:11,896 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2025-07-01 19:07:11,914 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.7.0
+2025-07-01 19:07:11,923 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2025-07-01 19:07:11,931 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2025-07-01 19:07:11,939 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLEMGR.4.0.0
+2025-07-01 19:07:11,945 [WARN] PackLoader:240 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2025-07-01 19:07:11,947 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : Cortex-A Device cause : null
+2025-07-01 19:07:11,952 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 19:07:11,952 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 19:07:11,953 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 19:07:11,955 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.0.0
+2025-07-01 19:07:11,958 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2025-07-01 19:07:11,967 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 19:07:11,968 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 19:07:11,968 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 19:07:11,968 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 19:07:11,969 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 19:07:11,972 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2025-07-01 19:07:11,977 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENV1.5.0.0
+2025-07-01 19:07:11,984 [WARN] PackLoader:240 - Cannot read IP mode file for WES.I-CUBE-Cesium.1.3.0
+2025-07-01 19:07:11,988 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2025-07-01 19:07:11,993 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2025-07-01 19:07:11,998 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.0
+2025-07-01 19:07:12,000 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2025-07-01 19:07:12,002 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.1.0
+2025-07-01 19:07:12,033 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.2.0
+2025-07-01 19:07:12,129 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2025-07-01 19:07:12,133 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SAFEA1.1.2.2
+2025-07-01 19:07:12,137 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2025-07-01 19:07:12,143 [WARN] PackLoader:240 - Cannot read IP mode file for EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1
+2025-07-01 19:07:12,146 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2025-07-01 19:07:12,148 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2025-07-01 19:07:12,151 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TCPP.4.2.0
+2025-07-01 19:07:12,155 [WARN] PackLoader:240 - Cannot read IP mode file for RealThread.X-CUBE-RT-Thread_Nano.4.1.1
+2025-07-01 19:07:12,157 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2025-07-01 19:07:12,160 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.1.0
+2025-07-01 19:07:12,164 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2025-07-01 19:07:12,168 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST67W61.1.0.0
+2025-07-01 19:07:12,187 [WARN] PackLoader:240 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2025-07-01 19:07:12,215 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-07-01 19:07:12,239 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.3.0
+2025-07-01 19:07:12,314 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2025-07-01 19:07:12,322 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2025-07-01 19:07:12,325 [WARN] PackLoader:240 - Cannot read IP mode file for Avnet-IotConnect.X-CUBE-IoTC-DA16k-PMOD.1.0.0
+2025-07-01 19:07:12,327 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2025-07-01 19:07:12,335 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2025-07-01 19:07:12,340 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.1.0
+2025-07-01 19:07:12,344 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0
+2025-07-01 19:07:12,352 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 19:07:12,353 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2025-07-01 19:07:12,354 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 19:07:12,354 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 19:07:12,354 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 19:07:12,357 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2025-07-01 19:07:12,368 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.3.0
+2025-07-01 19:07:12,376 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,376 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,377 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2025-07-01 19:07:12,378 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,378 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,378 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,378 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,378 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 19:07:12,381 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.0.1
+2025-07-01 19:07:12,383 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.25.0
+2025-07-01 19:07:12,387 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STBOX1.2.0.0
+2025-07-01 19:07:12,393 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2025-07-01 19:07:12,404 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.1.0
+2025-07-01 19:07:12,407 [WARN] PackLoader:240 - Cannot read IP mode file for Cesanta.I-CUBE-Mongoose.7.13.0
+2025-07-01 19:07:12,413 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2025-07-01 19:07:12,416 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2025-07-01 19:07:12,423 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-IPS.3.1.0
+2025-07-01 19:07:12,427 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2025-07-01 19:07:12,430 [WARN] PackLoader:240 - Cannot read IP mode file for portGmbH.I-Cube-SoM-uGOAL.1.1.0
+2025-07-01 19:07:12,435 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOF1.3.4.3
+2025-07-01 19:07:12,441 [INFO] ThirdParty:978 - Integrity check success = true
+2025-07-01 19:07:12,441 [INFO] IntegrityCheckThread:100 - exiting critical section [integrity check]
+2025-07-01 19:07:12,441 [INFO] IntegrityCheckThread:103 - End integrity checks thread
+2025-07-01 19:15:01,095 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-07-01 20:43:40,958 [INFO] Activator:176 - 
+
+
+2025-07-01 20:43:40,960 [INFO] Activator:177 - !SESSION log4j initialized
+2025-07-01 20:43:43,870 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-07-01 20:43:44,506 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 20:43:44,521 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 20:43:44,521 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 20:43:44,521 [WARN] ApiDb:259 - Overriding images path with different value:  => /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 20:43:44,527 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 20:43:44,529 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 20:43:44,531 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 20:43:44,640 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 20:43:44,686 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 20:43:44,687 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 20:43:44,687 [INFO] ApiDb:261 - Set plugin images path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 20:43:44,687 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,687 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 20:43:44,687 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,687 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 20:43:44,687 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,687 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,687 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 20:43:44,747 [INFO] MainPanel:272 - HeapMemory: 268435456
+2025-07-01 20:43:44,895 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 20:43:44,895 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 20:43:44,896 [INFO] ApiDb:261 - Set plugin images path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 20:43:44,896 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,896 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 20:43:44,896 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,896 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 20:43:44,896 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,896 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 20:43:44,896 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 20:43:44,919 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 20:43:44,926 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2025-07-01 20:43:44,931 [INFO] PluginManage:310 - Check plugin analytics
+2025-07-01 20:43:45,076 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: 
+2025-07-01 20:43:45,076 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: 
+2025-07-01 20:43:45,076 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: 
+2025-07-01 20:43:45,078 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2025-07-01 20:43:45,078 [INFO] PluginManage:310 - Check plugin cadmodel
+2025-07-01 20:43:45,082 [INFO] CADModel:105 - Init CAD model plugin
+2025-07-01 20:43:45,082 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2025-07-01 20:43:45,082 [INFO] PluginManage:310 - Check plugin clock
+2025-07-01 20:43:45,090 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2025-07-01 20:43:45,091 [INFO] PluginManage:310 - Check plugin ddr
+2025-07-01 20:43:45,092 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2025-07-01 20:43:45,092 [INFO] PluginManage:310 - Check plugin filemanager
+2025-07-01 20:43:45,198 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2025-07-01 20:43:45,198 [INFO] PluginManage:310 - Check plugin ipmanager
+2025-07-01 20:43:45,202 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2025-07-01 20:43:45,202 [INFO] PluginManage:310 - Check plugin lpbam
+2025-07-01 20:43:45,209 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2025-07-01 20:43:45,209 [INFO] PluginManage:310 - Check plugin memorymap
+2025-07-01 20:43:45,219 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2025-07-01 20:43:45,219 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2025-07-01 20:43:45,225 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2025-07-01 20:43:45,226 [INFO] PluginManage:310 - Check plugin pinoutconfig
+2025-07-01 20:43:45,284 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2025-07-01 20:43:45,378 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2025-07-01 20:43:45,378 [INFO] PluginManage:310 - Check plugin power
+2025-07-01 20:43:45,386 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2025-07-01 20:43:45,386 [INFO] PluginManage:310 - Check plugin projectmanager
+2025-07-01 20:43:45,396 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2025-07-01 20:43:45,396 [INFO] PluginManage:310 - Check plugin rif
+2025-07-01 20:43:45,402 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2025-07-01 20:43:45,402 [INFO] PluginManage:310 - Check plugin thirdparty
+2025-07-01 20:43:45,504 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2025-07-01 20:43:45,503 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2025-07-01 20:43:45,504 [INFO] PluginManage:310 - Check plugin tools
+2025-07-01 20:43:45,504 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2025-07-01 20:43:45,504 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2025-07-01 20:43:45,506 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2025-07-01 20:43:45,506 [INFO] PluginManage:310 - Check plugin tutovideos
+2025-07-01 20:43:45,661 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2025-07-01 20:43:45,661 [INFO] PluginManage:310 - Check plugin updater
+2025-07-01 20:43:45,676 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2025-07-01 20:43:45,677 [INFO] PluginManage:310 - Check plugin userauth
+2025-07-01 20:43:45,680 [INFO] UserAuth:118 - Init User Auth plugin
+2025-07-01 20:43:45,680 [INFO] PluginManage:359 - Loaded plugin userauth (category:base,tabindex:14)
+2025-07-01 20:43:45,681 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+2025-07-01 20:43:45,809 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-07-01 20:43:45,855 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 20:43:45,855 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 20:43:45,862 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,862 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2025-07-01 20:43:45,866 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,867 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2025-07-01 20:43:45,872 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,872 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2025-07-01 20:43:45,878 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,879 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2025-07-01 20:43:45,880 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,880 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2025-07-01 20:43:45,881 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,881 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2025-07-01 20:43:45,883 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,883 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2025-07-01 20:43:45,885 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,885 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2025-07-01 20:43:45,889 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,891 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2025-07-01 20:43:45,895 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,895 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2025-07-01 20:43:45,897 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,897 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2025-07-01 20:43:45,899 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,899 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2025-07-01 20:43:45,901 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,901 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2025-07-01 20:43:45,903 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,903 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2025-07-01 20:43:45,904 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,904 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2025-07-01 20:43:45,907 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,908 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2025-07-01 20:43:45,909 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,909 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2025-07-01 20:43:45,910 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,911 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2025-07-01 20:43:45,912 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,912 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2025-07-01 20:43:45,914 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,914 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2025-07-01 20:43:45,919 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,919 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2025-07-01 20:43:45,920 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,920 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2025-07-01 20:43:45,921 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,921 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2025-07-01 20:43:45,922 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,922 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2025-07-01 20:43:45,927 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,927 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2025-07-01 20:43:45,928 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,928 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2025-07-01 20:43:45,930 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,930 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2025-07-01 20:43:45,931 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,932 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2025-07-01 20:43:45,933 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,933 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2025-07-01 20:43:45,935 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,935 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2025-07-01 20:43:45,936 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,936 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2025-07-01 20:43:45,938 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,938 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2025-07-01 20:43:45,939 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,939 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2025-07-01 20:43:45,941 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,941 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+2025-07-01 20:43:45,945 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,946 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2025-07-01 20:43:45,947 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,947 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2025-07-01 20:43:45,950 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,951 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2025-07-01 20:43:45,954 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,955 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2025-07-01 20:43:45,956 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,956 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2025-07-01 20:43:45,958 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,958 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2025-07-01 20:43:45,959 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,959 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2025-07-01 20:43:45,961 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,961 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2025-07-01 20:43:45,963 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,963 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2025-07-01 20:43:45,965 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,965 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2025-07-01 20:43:45,967 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,967 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2025-07-01 20:43:45,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 20:43:45,969 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2025-07-01 20:43:46,062 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,083 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 20:43:46,094 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 20:43:46,099 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 20:43:46,099 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 20:43:46,099 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,099 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2025-07-01 20:43:46,203 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,204 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 20:43:46,204 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 20:43:46,204 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,204 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2025-07-01 20:43:46,207 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,273 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,276 [INFO] DbMcusAds:53 - JSON generation date=Wed May 07 06:07:55 BRT 2025 (1746608875484)
+2025-07-01 20:43:46,276 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,302 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2025-07-01 20:43:46,492 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,494 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,494 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,494 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2025-07-01 20:43:46,494 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 20:43:46,517 [ERROR] Updater:1198 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2025-07-01 20:43:46,518 [INFO] Updater:1134 - Updater Version found : 6.14.1
+2025-07-01 20:43:46,533 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 20:43:48,505 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [2/15]
+2025-07-01 20:43:49,383 [INFO] MainUpdater:2872 - connection check result : 10
+2025-07-01 20:43:49,384 [INFO] MainUpdater:289 - Updater Check For Update Now.
+2025-07-01 20:43:49,384 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.141
+2025-07-01 20:43:49,396 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2025-07-01 20:43:49,396 [INFO] UserAuth:171 - activating auth plugin
+2025-07-01 20:43:49,398 [INFO] UserAuth:484 - Internet connection configuration mode: 1
+2025-07-01 20:43:49,414 [INFO] JxBrowserEngine:152 - Initiate JxBrowser Engine with user profile folder
+2025-07-01 20:43:49,544 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2025-07-01 20:43:51,348 [INFO] WebApp:169 - Instantiating new browser for Auth
+2025-07-01 20:43:51,721 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0
+2025-07-01 20:43:51,740 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2025-07-01 20:43:51,746 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST60.1.0.0
+2025-07-01 20:43:51,782 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2025-07-01 20:43:51,808 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.7.0
+2025-07-01 20:43:51,824 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2025-07-01 20:43:51,835 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2025-07-01 20:43:51,843 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLEMGR.4.0.0
+2025-07-01 20:43:51,848 [WARN] PackLoader:240 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2025-07-01 20:43:51,850 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : Cortex-A Device cause : null
+2025-07-01 20:43:51,858 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 20:43:51,858 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 20:43:51,858 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 20:43:51,860 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.0.0
+2025-07-01 20:43:51,863 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2025-07-01 20:43:51,869 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 20:43:51,869 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 20:43:51,869 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 20:43:51,869 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 20:43:51,869 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 20:43:51,871 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2025-07-01 20:43:51,874 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENV1.5.0.0
+2025-07-01 20:43:51,880 [WARN] PackLoader:240 - Cannot read IP mode file for WES.I-CUBE-Cesium.1.3.0
+2025-07-01 20:43:51,886 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2025-07-01 20:43:51,892 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2025-07-01 20:43:51,897 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.0
+2025-07-01 20:43:51,900 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2025-07-01 20:43:51,903 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.1.0
+2025-07-01 20:43:51,966 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.2.0
+2025-07-01 20:43:52,124 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2025-07-01 20:43:52,128 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SAFEA1.1.2.2
+2025-07-01 20:43:52,132 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2025-07-01 20:43:52,137 [WARN] PackLoader:240 - Cannot read IP mode file for EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1
+2025-07-01 20:43:52,140 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2025-07-01 20:43:52,143 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2025-07-01 20:43:52,150 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TCPP.4.2.0
+2025-07-01 20:43:52,155 [WARN] PackLoader:240 - Cannot read IP mode file for RealThread.X-CUBE-RT-Thread_Nano.4.1.1
+2025-07-01 20:43:52,158 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2025-07-01 20:43:52,162 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.1.0
+2025-07-01 20:43:52,168 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2025-07-01 20:43:52,173 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST67W61.1.0.0
+2025-07-01 20:43:52,196 [WARN] PackLoader:240 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2025-07-01 20:43:52,229 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-07-01 20:43:52,277 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.3.0
+2025-07-01 20:43:52,338 [INFO] WebApp:463 - Apply proxy settings
+2025-07-01 20:43:52,338 [INFO] WebApp:548 - Chromium requires no authentication
+2025-07-01 20:43:52,377 [INFO] WebApp:491 - Direct internet connection detected
+2025-07-01 20:43:52,382 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2025-07-01 20:43:52,391 [INFO] WebApp:894 - Register for checkConnection events
+2025-07-01 20:43:52,391 [INFO] WebApp:463 - Apply proxy settings
+2025-07-01 20:43:52,391 [INFO] WebApp:548 - Chromium requires no authentication
+2025-07-01 20:43:52,392 [INFO] WebApp:491 - Direct internet connection detected
+2025-07-01 20:43:52,396 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2025-07-01 20:43:52,401 [WARN] PackLoader:240 - Cannot read IP mode file for Avnet-IotConnect.X-CUBE-IoTC-DA16k-PMOD.1.0.0
+2025-07-01 20:43:52,404 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2025-07-01 20:43:52,420 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2025-07-01 20:43:52,436 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.1.0
+2025-07-01 20:43:52,443 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0
+2025-07-01 20:43:52,458 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 20:43:52,459 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2025-07-01 20:43:52,460 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 20:43:52,462 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 20:43:52,463 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 20:43:52,468 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2025-07-01 20:43:52,486 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.3.0
+2025-07-01 20:43:52,512 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,512 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,513 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2025-07-01 20:43:52,514 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,514 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,514 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,514 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,514 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 20:43:52,519 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.0.1
+2025-07-01 20:43:52,523 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.25.0
+2025-07-01 20:43:52,544 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STBOX1.2.0.0
+2025-07-01 20:43:52,572 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2025-07-01 20:43:52,589 [INFO] WebApp:225 - Starting web application
+2025-07-01 20:43:52,589 [INFO] WebApp:593 - Web application path used /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515/db/plugins/mcufinder/reactClient1/index.html
+2025-07-01 20:43:52,593 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.1.0
+2025-07-01 20:43:52,597 [WARN] PackLoader:240 - Cannot read IP mode file for Cesanta.I-CUBE-Mongoose.7.13.0
+2025-07-01 20:43:52,626 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2025-07-01 20:43:52,634 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2025-07-01 20:43:52,653 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-IPS.3.1.0
+2025-07-01 20:43:52,665 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2025-07-01 20:43:52,671 [WARN] PackLoader:240 - Cannot read IP mode file for portGmbH.I-Cube-SoM-uGOAL.1.1.0
+2025-07-01 20:43:52,699 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOF1.3.4.3
+2025-07-01 20:43:52,706 [INFO] ThirdParty:978 - Integrity check success = true
+2025-07-01 20:43:52,707 [INFO] IntegrityCheckThread:100 - exiting critical section [integrity check]
+2025-07-01 20:43:52,707 [INFO] IntegrityCheckThread:103 - End integrity checks thread
+2025-07-01 20:43:52,908 [INFO] WebApp:191 - Connection restablished
+2025-07-01 21:04:10,734 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-07-01 21:13:31,232 [INFO] Activator:176 - 
+
+
+2025-07-01 21:13:31,234 [INFO] Activator:177 - !SESSION log4j initialized
+2025-07-01 21:13:35,191 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-07-01 21:13:36,051 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 21:13:36,076 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 21:13:36,076 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 21:13:36,077 [WARN] ApiDb:259 - Overriding images path with different value:  => /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 21:13:36,085 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 21:13:36,086 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 21:13:36,089 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 21:13:36,226 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 21:13:36,289 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 21:13:36,290 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 21:13:36,290 [INFO] ApiDb:261 - Set plugin images path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 21:13:36,290 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,290 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 21:13:36,290 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,290 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 21:13:36,290 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,290 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,291 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 21:13:36,373 [INFO] MainPanel:272 - HeapMemory: 268435456
+2025-07-01 21:13:36,519 [INFO] DbMcusXml:78 - Set database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//mcu/
+2025-07-01 21:13:36,519 [INFO] ApiDb:274 - Set plugin database path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/boardmanager/
+2025-07-01 21:13:36,519 [INFO] ApiDb:261 - Set plugin images path to: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515//db//plugins/mcufinder/images/
+2025-07-01 21:13:36,520 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,520 [INFO] ApiDb:250 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 21:13:36,520 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,520 [INFO] DbMcusAds:125 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/
+2025-07-01 21:13:36,520 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,520 [WARN] DbFile:41 - Overriding database path with different value: /home/ariane/.stmcufinder/plugins/mcufinder/ => /home/ariane/.stmcufinder/plugins/mcufinder
+2025-07-01 21:13:36,520 [INFO] CrossReferenceDbSqlite:203 - Set database path to: /home/ariane/.stmcufinder/plugins/mcufinder//mcu/cs/
+2025-07-01 21:13:36,537 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 21:13:36,538 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2025-07-01 21:13:36,539 [INFO] PluginManage:310 - Check plugin analytics
+2025-07-01 21:13:36,701 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: 
+2025-07-01 21:13:36,702 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: 
+2025-07-01 21:13:36,702 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: 
+2025-07-01 21:13:36,704 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2025-07-01 21:13:36,705 [INFO] PluginManage:310 - Check plugin cadmodel
+2025-07-01 21:13:36,710 [INFO] CADModel:105 - Init CAD model plugin
+2025-07-01 21:13:36,710 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2025-07-01 21:13:36,710 [INFO] PluginManage:310 - Check plugin clock
+2025-07-01 21:13:36,720 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2025-07-01 21:13:36,721 [INFO] PluginManage:310 - Check plugin ddr
+2025-07-01 21:13:36,723 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2025-07-01 21:13:36,723 [INFO] PluginManage:310 - Check plugin filemanager
+2025-07-01 21:13:36,855 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2025-07-01 21:13:36,855 [INFO] PluginManage:310 - Check plugin ipmanager
+2025-07-01 21:13:36,859 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2025-07-01 21:13:36,859 [INFO] PluginManage:310 - Check plugin lpbam
+2025-07-01 21:13:36,869 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2025-07-01 21:13:36,869 [INFO] PluginManage:310 - Check plugin memorymap
+2025-07-01 21:13:36,880 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2025-07-01 21:13:36,880 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2025-07-01 21:13:36,888 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2025-07-01 21:13:36,888 [INFO] PluginManage:310 - Check plugin pinoutconfig
+2025-07-01 21:13:36,983 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2025-07-01 21:13:37,114 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2025-07-01 21:13:37,115 [INFO] PluginManage:310 - Check plugin power
+2025-07-01 21:13:37,124 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2025-07-01 21:13:37,124 [INFO] PluginManage:310 - Check plugin projectmanager
+2025-07-01 21:13:37,141 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2025-07-01 21:13:37,141 [INFO] PluginManage:310 - Check plugin rif
+2025-07-01 21:13:37,148 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2025-07-01 21:13:37,148 [INFO] PluginManage:310 - Check plugin thirdparty
+2025-07-01 21:13:37,258 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2025-07-01 21:13:37,258 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2025-07-01 21:13:37,259 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2025-07-01 21:13:37,259 [INFO] PluginManage:310 - Check plugin tools
+2025-07-01 21:13:37,259 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2025-07-01 21:13:37,261 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2025-07-01 21:13:37,261 [INFO] PluginManage:310 - Check plugin tutovideos
+2025-07-01 21:13:37,407 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2025-07-01 21:13:37,407 [INFO] PluginManage:310 - Check plugin updater
+2025-07-01 21:13:37,426 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2025-07-01 21:13:37,427 [INFO] PluginManage:310 - Check plugin userauth
+2025-07-01 21:13:37,431 [INFO] UserAuth:118 - Init User Auth plugin
+2025-07-01 21:13:37,433 [INFO] PluginManage:359 - Loaded plugin userauth (category:base,tabindex:14)
+2025-07-01 21:13:37,433 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+2025-07-01 21:13:37,713 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-07-01 21:13:37,801 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 21:13:37,802 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 21:13:37,811 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,812 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2025-07-01 21:13:37,820 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,820 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2025-07-01 21:13:37,827 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,827 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2025-07-01 21:13:37,838 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,838 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2025-07-01 21:13:37,840 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,840 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2025-07-01 21:13:37,842 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,842 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2025-07-01 21:13:37,844 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,844 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2025-07-01 21:13:37,851 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,851 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2025-07-01 21:13:37,858 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,860 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2025-07-01 21:13:37,869 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,869 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2025-07-01 21:13:37,871 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,871 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2025-07-01 21:13:37,874 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,874 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2025-07-01 21:13:37,877 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,878 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2025-07-01 21:13:37,883 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,883 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2025-07-01 21:13:37,886 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,886 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2025-07-01 21:13:37,890 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,891 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2025-07-01 21:13:37,892 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,892 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2025-07-01 21:13:37,899 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,899 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2025-07-01 21:13:37,903 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,903 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2025-07-01 21:13:37,905 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,905 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2025-07-01 21:13:37,913 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,914 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2025-07-01 21:13:37,916 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,916 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2025-07-01 21:13:37,918 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,919 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2025-07-01 21:13:37,920 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,920 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2025-07-01 21:13:37,927 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,927 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2025-07-01 21:13:37,931 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,931 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2025-07-01 21:13:37,934 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,935 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2025-07-01 21:13:37,937 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,937 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2025-07-01 21:13:37,939 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,940 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2025-07-01 21:13:37,947 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,947 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2025-07-01 21:13:37,949 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,950 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2025-07-01 21:13:37,952 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,952 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2025-07-01 21:13:37,954 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,954 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2025-07-01 21:13:37,957 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,957 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+2025-07-01 21:13:37,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,966 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2025-07-01 21:13:37,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,968 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2025-07-01 21:13:37,973 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,973 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2025-07-01 21:13:37,982 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,982 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2025-07-01 21:13:37,985 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,985 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2025-07-01 21:13:37,987 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,988 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2025-07-01 21:13:37,989 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,989 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2025-07-01 21:13:37,993 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:37,993 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2025-07-01 21:13:37,999 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:38,000 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2025-07-01 21:13:38,003 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:38,003 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2025-07-01 21:13:38,005 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:38,005 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2025-07-01 21:13:38,009 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-07-01 21:13:38,009 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2025-07-01 21:13:38,116 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,142 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 21:13:38,155 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-07-01 21:13:38,163 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 21:13:38,163 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 21:13:38,163 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,164 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2025-07-01 21:13:38,287 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,289 [INFO] CADModel:165 - CPN selected for project level
+2025-07-01 21:13:38,289 [INFO] CADModel:114 - Register for checkConnection events
+2025-07-01 21:13:38,289 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,289 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2025-07-01 21:13:38,293 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,396 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,399 [INFO] DbMcusAds:53 - JSON generation date=Wed May 07 06:07:55 BRT 2025 (1746608875484)
+2025-07-01 21:13:38,399 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,429 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2025-07-01 21:13:38,630 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,632 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,632 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,633 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2025-07-01 21:13:38,633 [FATAL] Updater:351 - Updater called before beeing initialized
+2025-07-01 21:13:38,664 [ERROR] Updater:1198 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2025-07-01 21:13:38,666 [INFO] Updater:1134 - Updater Version found : 6.14.1
+2025-07-01 21:13:38,685 [INFO] ApplicationProperties:184 - Using Application install path: /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515
+2025-07-01 21:13:38,935 [INFO] MainUpdater:2872 - connection check result : 10
+2025-07-01 21:13:38,936 [INFO] MainUpdater:289 - Updater Check For Update Now.
+2025-07-01 21:13:38,936 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.141
+2025-07-01 21:13:38,940 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2025-07-01 21:13:38,940 [INFO] UserAuth:171 - activating auth plugin
+2025-07-01 21:13:38,943 [INFO] UserAuth:484 - Internet connection configuration mode: 1
+2025-07-01 21:13:38,961 [INFO] JxBrowserEngine:152 - Initiate JxBrowser Engine with user profile folder
+2025-07-01 21:13:39,106 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2025-07-01 21:13:40,386 [INFO] WebApp:169 - Instantiating new browser for Auth
+2025-07-01 21:13:40,471 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0
+2025-07-01 21:13:40,483 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2025-07-01 21:13:40,490 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST60.1.0.0
+2025-07-01 21:13:40,533 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2025-07-01 21:13:40,568 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.7.0
+2025-07-01 21:13:40,582 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2025-07-01 21:13:40,595 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2025-07-01 21:13:40,608 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLEMGR.4.0.0
+2025-07-01 21:13:40,621 [WARN] PackLoader:240 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2025-07-01 21:13:40,627 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : Cortex-A Device cause : null
+2025-07-01 21:13:40,640 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 21:13:40,640 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 21:13:40,640 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2025-07-01 21:13:40,647 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.0.0
+2025-07-01 21:13:40,652 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2025-07-01 21:13:40,664 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 21:13:40,664 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 21:13:40,665 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 21:13:40,665 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 21:13:40,665 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-07-01 21:13:40,667 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2025-07-01 21:13:40,672 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENV1.5.0.0
+2025-07-01 21:13:40,685 [WARN] PackLoader:240 - Cannot read IP mode file for WES.I-CUBE-Cesium.1.3.0
+2025-07-01 21:13:40,690 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2025-07-01 21:13:40,700 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2025-07-01 21:13:40,707 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.0
+2025-07-01 21:13:40,712 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2025-07-01 21:13:40,717 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.1.0
+2025-07-01 21:13:40,775 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.2.0
+2025-07-01 21:13:40,982 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2025-07-01 21:13:40,997 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SAFEA1.1.2.2
+2025-07-01 21:13:41,004 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2025-07-01 21:13:41,014 [WARN] PackLoader:240 - Cannot read IP mode file for EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1
+2025-07-01 21:13:41,022 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2025-07-01 21:13:41,028 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2025-07-01 21:13:41,040 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TCPP.4.2.0
+2025-07-01 21:13:41,050 [WARN] PackLoader:240 - Cannot read IP mode file for RealThread.X-CUBE-RT-Thread_Nano.4.1.1
+2025-07-01 21:13:41,054 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2025-07-01 21:13:41,061 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.1.0
+2025-07-01 21:13:41,068 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2025-07-01 21:13:41,073 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST67W61.1.0.0
+2025-07-01 21:13:41,104 [WARN] PackLoader:240 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2025-07-01 21:13:41,143 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-07-01 21:13:41,184 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.3.0
+2025-07-01 21:13:41,319 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2025-07-01 21:13:41,335 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2025-07-01 21:13:41,339 [WARN] PackLoader:240 - Cannot read IP mode file for Avnet-IotConnect.X-CUBE-IoTC-DA16k-PMOD.1.0.0
+2025-07-01 21:13:41,343 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2025-07-01 21:13:41,358 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2025-07-01 21:13:41,366 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.1.0
+2025-07-01 21:13:41,372 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0
+2025-07-01 21:13:41,388 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 21:13:41,389 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2025-07-01 21:13:41,390 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 21:13:41,390 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 21:13:41,391 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-07-01 21:13:41,397 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2025-07-01 21:13:41,415 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.3.0
+2025-07-01 21:13:41,428 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,429 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,430 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2025-07-01 21:13:41,431 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,431 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,432 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,432 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,432 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-07-01 21:13:41,444 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.0.1
+2025-07-01 21:13:41,453 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.25.0
+2025-07-01 21:13:41,460 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STBOX1.2.0.0
+2025-07-01 21:13:41,472 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2025-07-01 21:13:41,493 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.1.0
+2025-07-01 21:13:41,499 [WARN] PackLoader:240 - Cannot read IP mode file for Cesanta.I-CUBE-Mongoose.7.13.0
+2025-07-01 21:13:41,520 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2025-07-01 21:13:41,532 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2025-07-01 21:13:41,562 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-IPS.3.1.0
+2025-07-01 21:13:41,579 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2025-07-01 21:13:41,598 [WARN] PackLoader:240 - Cannot read IP mode file for portGmbH.I-Cube-SoM-uGOAL.1.1.0
+2025-07-01 21:13:41,622 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOF1.3.4.3
+2025-07-01 21:13:41,634 [INFO] ThirdParty:978 - Integrity check success = true
+2025-07-01 21:13:41,634 [INFO] IntegrityCheckThread:100 - exiting critical section [integrity check]
+2025-07-01 21:13:41,634 [INFO] IntegrityCheckThread:103 - End integrity checks thread
+2025-07-01 21:13:41,708 [INFO] WebApp:463 - Apply proxy settings
+2025-07-01 21:13:41,709 [INFO] WebApp:548 - Chromium requires no authentication
+2025-07-01 21:13:41,736 [INFO] WebApp:491 - Direct internet connection detected
+2025-07-01 21:13:41,756 [INFO] WebApp:894 - Register for checkConnection events
+2025-07-01 21:13:41,756 [INFO] WebApp:463 - Apply proxy settings
+2025-07-01 21:13:41,757 [INFO] WebApp:548 - Chromium requires no authentication
+2025-07-01 21:13:41,757 [INFO] WebApp:491 - Direct internet connection detected
+2025-07-01 21:13:41,992 [INFO] WebApp:225 - Starting web application
+2025-07-01 21:13:41,992 [INFO] WebApp:593 - Web application path used /opt/st/stm32cubeide_1.18.1/plugins/com.st.stm32cube.common.mx_6.14.1.202504091515/db/plugins/mcufinder/reactClient1/index.html
+2025-07-01 21:13:42,267 [INFO] WebApp:191 - Connection restablished
+2025-07-01 21:19:21,543 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

@@ -1,0 +1,5 @@
+chmod +x st-stm32cubeide_1.18.1_24813_20250409_2138_amd64.deb_bundle.sh
+ 
+./st-stm32cubeide_1.18.1_24813_20250409_2138_amd64.deb_bundle.sh
+
+sudo ./st-stm32cubeide_1.18.1_24813_20250409_2138_amd64.deb_bundle.sh

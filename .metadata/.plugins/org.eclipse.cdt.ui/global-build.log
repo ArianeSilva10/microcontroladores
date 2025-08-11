@@ -1,0 +1,14 @@
+19:40:31 **** Incremental Build of configuration Debug for project projeto_final ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/aht20.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -DSTM32F103xB=STM32F103xB -c -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/projeto_final/Inc" -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/projeto_final/F1_Header/Include" -I"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/projeto_final/F1_Header/Device/ST/STM32F1xx/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aht20.d" -MT"Src/aht20.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/aht20.o"
+arm-none-eabi-gcc -o "projeto_final.elf" @"objects.list"   -mcpu=cortex-m3 -T"/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/projeto_final/STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="projeto_final.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: projeto_final.elf
+ 
+arm-none-eabi-size  projeto_final.elf 
+arm-none-eabi-objdump -h -S projeto_final.elf  > "projeto_final.list"
+   text	   data	    bss	    dec	    hex	filename
+  11908	     92	   1916	  13916	   365c	projeto_final.elf
+Finished building: default.size.stdout
+ 
+Finished building: projeto_final.list
+ 

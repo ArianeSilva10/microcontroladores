@@ -1,0 +1,9 @@
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02_versao_2/F1_Header/Include/core_cm3.h:1511:22:__NVIC_EnableIRQ	16	static
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/Pratica_02_versao_2/F1_Header/Include/core_cm3.h:1639:22:__NVIC_SetPriority	16	static
+../Src/main.c:3:6:SystemClock_Config	4	static
+../Src/main.c:20:6:GPIO_Config	4	static
+../Src/main.c:42:6:AFIO_Config	4	static
+../Src/main.c:49:6:EXTI_Config	8	static
+../Src/main.c:65:6:EXTI4_IRQHandler	4	static
+../Src/main.c:74:6:EXTI9_5_IRQHandler	4	static
+../Src/main.c:89:5:main	8	static

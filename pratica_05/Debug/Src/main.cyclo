@@ -1,0 +1,6 @@
+/home/ariane/Documentos/faculdade/semestre_5/microcontroladores/pratica_05/F1_Header/Include/core_cm3.h:1511:22:__NVIC_EnableIRQ	2
+../Src/main.c:17:6:GpioSetup	1
+../Src/main.c:38:6:PWM_setup	1
+../Src/main.c:60:6:TIM3_IRQHandler	40
+../Src/main.c:209:6:Timer3_InterruptionSetup	1
+../Src/main.c:222:5:main	1
